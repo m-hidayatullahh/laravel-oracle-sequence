@@ -1,0 +1,51 @@
+{
+    "name": "dayatdev/laravel-oracle-sequence",
+    "description": "A Laravel package to handle Oracle SEQUENCE operations (auto NEXTVAL and sequence creation) easily.",
+    "keywords": [
+        "laravel",
+        "oracle",
+        "sequence",
+        "database",
+        "nextval",
+        "eloquent",
+        "migration"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "DayatDev",
+            "email": "dayattdev@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^9.0|^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DayatDev\\OracleSequence\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DayatDev\\OracleSequence\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DayatDev\\OracleSequence\\OracleSequenceServiceProvider"
+            ],
+            "aliases": {
+                "OracleSequence": "DayatDev\\OracleSequence\\Facades\\OracleSequence"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
